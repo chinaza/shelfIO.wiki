@@ -1,15 +1,19 @@
-Welcome to the shelfIO wiki!
+**# Welcome to the shelfIO wiki!**
 
-Follow the sample index.html page to get up and running immediately.
+**Follow the sample index.html page to get up and running immediately.**
 
 * To begin, create a shelfIO HTML container:
 
 `  <form class="shelfContainer">`
+
     `<br>`
+
     `<br>`
+
     `<div class="container-fluid visible" id="BookShelf">`
 
     `</div>`
+
   `</form>`
 
 
