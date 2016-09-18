@@ -1,4 +1,4 @@
-**# Welcome to the shelfIO wiki!**
+# Welcome to the shelfIO wiki!
 
 **Follow the sample index.html page to get up and running immediately.**
 
