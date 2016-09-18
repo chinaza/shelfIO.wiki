@@ -28,9 +28,9 @@
 `}`
 
 where
-id = Unique ID of each book (Containing only letters and numbers)
-title = Display title of each book
-img = Book cover image URL (Dimension: 130px X 176px)
+* id = Unique ID of each book (Containing only letters and numbers)
+* title = Display title of each book
+* img = Book cover image URL (Dimension: 130px X 176px)
 
 * As a second parameter, pass in the location of the shelf image relative to your current page 
 
